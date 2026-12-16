@@ -1,3 +1,4 @@
+
 body {
     min-height: 100vh;
     margin: 0;
@@ -81,3 +82,181 @@ body {
         flex-direction: column;
     }
 }
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --pine: #173d35;
+    --pine-dark: #12332d;
+    --cream: #fffaf1;
+    --berry: #a83e48;
+    --ink: #263b34;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.winter-header {
+    background:
+        radial-gradient(ellipse at 12% 0%, rgba(255, 255, 255, 0.1), transparent 28%),
+        var(--pine);
+    box-shadow: 0 5px 22px rgba(24, 43, 35, 0.12);
+}
+
+.winter-announcement {
+    padding: 9px 16px;
+    color: #fff8e9;
+    background: var(--berry);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.035em;
+}
+
+.winter-announcement span {
+    margin: 0 8px;
+    color: #f4d998;
+}
+
+.winter-navbar {
+    min-height: 92px;
+    padding: 14px 0;
+}
+
+.winter-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    margin-right: 24px;
+    color: #fffaf1;
+}
+
+.winter-brand:hover,
+.winter-brand:focus {
+    color: #fffaf1;
+}
+
+.brand-mark {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border: 1px solid rgba(255, 250, 241, 0.35);
+    border-radius: 50%;
+    background: rgba(255, 250, 241, 0.1);
+    font-size: 1.55rem;
+}
+
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.brand-name span {
+    color: #e6bd77;
+}
+
+.brand-tagline {
+    margin-top: 5px;
+    color: rgba(255, 250, 241, 0.72);
+    font-size: 0.69rem;
+    letter-spacing: 0.045em;
+}
+
+.winter-navbar .navbar-nav {
+    gap: 7px;
+}
+
+.winter-navbar .nav-link {
+    padding: 9px 11px;
+    color: rgba(255, 250, 241, 0.85);
+    font-size: 0.92rem;
+    transition: color 160ms ease;
+}
+
+.winter-navbar .nav-link:hover,
+.winter-navbar .nav-link:focus {
+    color: #e6bd77;
+}
+
+.winter-cart {
+    padding: 9px 17px;
+    border: 1px solid rgba(255, 250, 241, 0.55);
+    border-radius: 999px;
+    color: #fffaf1;
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.winter-cart span {
+    margin-right: 5px;
+    color: #e6bd77;
+    font-size: 1.1rem;
+    vertical-align: -1px;
+}
+
+.winter-cart:hover,
+.winter-cart:focus {
+    border-color: #fffaf1;
+    color: var(--pine);
+    background: #fffaf1;
+}
+
+.winter-cart:hover span,
+.winter-cart:focus span {
+    color: var(--berry);
+}
+
+.winter-toggler {
+    border-color: rgba(255, 250, 241, 0.45);
+}
+
+.winter-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(230, 189, 119, 0.3);
+}
+
+.winter-toggler .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+@media (max-width: 991.98px) {
+    .winter-navbar .navbar-collapse {
+        padding: 14px 0 5px;
+    }
+
+    .winter-navbar .navbar-nav {
+        gap: 0;
+    }
+
+    .winter-navbar .nav-link {
+        padding: 10px 0;
+    }
+
+    .winter-cart {
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 380px) {
+    .brand-name {
+        font-size: 1.12rem;
+    }
+
+    .brand-tagline {
+        font-size: 0.62rem;
+    }
+}
+
